@@ -8,7 +8,7 @@ With driver 620.85.02, two kernel stack samples showed different operations reac
 
 **Status:** The cause remains unconfirmed. This fork provides no driver fix. The [companion Bazzite fork](https://github.com/the-patch-dev/bazzite-NEWvidia) covers system integration and reproduction testing.
 
-[Research branch](https://github.com/the-patch-dev/open-gpu-kernel-modules/tree/research/kwin-rm-latency) · [Diagnostic findings on NVIDIA #1361](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1361#issuecomment-7835571200) · [Upstream repository](https://github.com/NVIDIA/open-gpu-kernel-modules)
+[Research branch](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some/tree/research/kwin-rm-latency) · [Diagnostic findings on NVIDIA #1361](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1361#issuecomment-7835571200) · [Upstream repository](https://github.com/NVIDIA/open-gpu-kernel-modules)
 
 ---
 
