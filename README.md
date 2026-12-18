@@ -6,7 +6,7 @@ This fork investigates why KWin’s main thread spends hundreds of milliseconds 
 
 With driver 620.85.02, two kernel stack samples showed different operations reaching the same NVIDIA Resource Manager write-lock acquisition path. One involved video memory allocation and the other involved DRM framebuffer creation. The next step is to measure time spent acquiring the lock and determine whether contention contributes to the hitches.
 
-**Status:** The cause remains unconfirmed. This fork provides no driver fix. The [companion Bazzite fork](https://github.com/the-patch-dev/bazzite-NEWvidia) covers system integration and reproduction testing.
+**Status:** The cause remains unconfirmed. This fork provides no driver fix. The [companion Bazzite fork](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later) covers system integration and reproduction testing.
 
 [Research branch](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some/tree/research/kwin-rm-latency) · [Diagnostic findings on NVIDIA #1361](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1361#issuecomment-7835571200) · [Upstream repository](https://github.com/NVIDIA/open-gpu-kernel-modules)
 
